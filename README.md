@@ -1,0 +1,1 @@
+Command to run application:  python -m streamlit run web_app.py
